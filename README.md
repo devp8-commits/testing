@@ -7,7 +7,7 @@ This repository is the working project for the milestone-based roadmap. It holds
 ## Repository layout
 
 ```
-.github/   Issue and pull request templates, CI workflows
+.github/   Planned: issue and pull request templates, CI workflows (issues #3–#5)
 docs/      User and developer documentation
 src/       Application source code
 tests/     Automated tests
@@ -30,4 +30,4 @@ tests/     Automated tests
 
 3. Make your changes, run the tests, and open a pull request against `main`.
 
-See the contribution guidelines for branch naming and review expectations.
+Contribution guidelines are planned (issue #4). Until they land, follow the branch naming in step 2.
